@@ -1,0 +1,81 @@
+
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard BI — Pilotage & KPI</title>
+<style>
+:root{
+  --bg0:#0b1020;
+  --bg1:#070a14;
+  --card:rgba(255,255,255,.06);
+  --line:rgba(255,255,255,.12);
+  --muted:rgba(255,255,255,.72);
+}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Arial;
+  background:linear-gradient(180deg,var(--bg0),var(--bg1));
+  color:#fff;
+}
+.wrap{max-width:1200px;margin:0 auto;padding:24px}
+.h1{font-size:32px;font-weight:900}
+.sub{color:var(--muted);max-width:80ch}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:16px;
+}
+.kpi{font-size:26px;font-weight:900}
+.label{font-size:12px;color:var(--muted)}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+@media(max-width:900px){.charts{grid-template-columns:1fr}}
+img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.footer{margin-top:30px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 class="h1">Dashboard BI — Pilotage & KPI</h1>
+  <p class="sub">
+    Démonstration de dashboard décisionnel : suivi de la performance business, analyse des tendances
+    et aide à la prise de décision. Données synthétiques réalistes (users, sessions, revenu, conversion).
+  </p>
+
+  <div class="grid">
+    <div class="card"><div class="label">Utilisateurs moyens / jour</div><div class="kpi">~1 000</div></div>
+    <div class="card"><div class="label">Sessions moyennes / jour</div><div class="kpi">~1 400</div></div>
+    <div class="card"><div class="label">Revenu annuel</div><div class="kpi">~550 K€</div></div>
+    <div class="card"><div class="label">Taux de conversion</div><div class="kpi">~2.6 %</div></div>
+  </div>
+
+  <div class="charts">
+    <div class="card">
+      <h3>Revenu journalier</h3>
+      <img src="assets/revenue_timeseries.png">
+    </div>
+    <div class="card">
+      <h3>Utilisateurs & Sessions</h3>
+      <img src="assets/users_sessions.png">
+    </div>
+    <div class="card">
+      <h3>Revenu mensuel</h3>
+      <img src="assets/monthly_revenue.png">
+    </div>
+    <div class="card">
+      <h3>Taux de conversion</h3>
+      <img src="assets/conversion_rate.png">
+    </div>
+  </div>
+
+  <div class="footer">
+    Projet BI — Visualisation, KPI, storytelling & aide à la décision.
+  </div>
+</div>
+</body>
+</html>
